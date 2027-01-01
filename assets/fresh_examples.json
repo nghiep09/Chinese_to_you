@@ -1,0 +1,1454 @@
+{
+ "HSK1": [
+  [
+   {
+    "zh": "姐姐想喝茶，我呢？",
+    "vi": "Chị gái muốn uống trà, còn tôi thì sao?",
+    "word": "茶"
+   },
+   {
+    "zh": "姐姐想喝水，我呢？",
+    "vi": "Chị gái muốn uống nước, còn tôi thì sao?",
+    "word": "水"
+   }
+  ],
+  [
+   {
+    "zh": "爸爸今天不坐车去学校。",
+    "vi": "Bố hôm nay không đi xe đến trường.",
+    "word": "爸爸"
+   },
+   {
+    "zh": "妈妈今天不坐车去学校。",
+    "vi": "Mẹ hôm nay không đi xe đến trường.",
+    "word": "妈妈"
+   }
+  ],
+  [
+   {
+    "zh": "你看，猫在桌子下面！",
+    "vi": "Nhìn kìa, mèo ở dưới bàn!",
+    "word": "桌子"
+   },
+   {
+    "zh": "你看，猫在椅子下面！",
+    "vi": "Nhìn kìa, mèo ở dưới ghế!",
+    "word": "椅子"
+   }
+  ],
+  [
+   {
+    "zh": "我有三个中国朋友。",
+    "vi": "Tôi có ba người bạn Trung Quốc.",
+    "word": "三"
+   },
+   {
+    "zh": "我有五个中国朋友。",
+    "vi": "Tôi có năm người bạn Trung Quốc.",
+    "word": "五"
+   }
+  ],
+  [
+   {
+    "zh": "这个杯子是老师的。",
+    "vi": "Chiếc cốc này là của giáo viên.",
+    "word": "老师"
+   },
+   {
+    "zh": "这个杯子是医生的。",
+    "vi": "Chiếc cốc này là của bác sĩ.",
+    "word": "医生"
+   }
+  ],
+  [
+   {
+    "zh": "我和小王星期二去北京。",
+    "vi": "Tôi và Tiểu Vương đi Bắc Kinh vào thứ ba.",
+    "word": "二"
+   },
+   {
+    "zh": "我和小王星期四去北京。",
+    "vi": "Tôi và Tiểu Vương đi Bắc Kinh vào thứ năm.",
+    "word": "四"
+   }
+  ],
+  [
+   {
+    "zh": "你家有几本中文书？",
+    "vi": "Nhà bạn có mấy quyển sách tiếng Trung?",
+    "word": "几"
+   },
+   {
+    "zh": "你家有多少本中文书？",
+    "vi": "Nhà bạn có bao nhiêu quyển sách tiếng Trung?",
+    "word": "多少"
+   }
+  ],
+  [
+   {
+    "zh": "那个人不是我的同学。",
+    "vi": "Người kia không phải bạn học của tôi.",
+    "word": "同学"
+   },
+   {
+    "zh": "那个人不是我的朋友。",
+    "vi": "Người kia không phải bạn của tôi.",
+    "word": "朋友"
+   }
+  ],
+  [
+   {
+    "zh": "她今天买了两个苹果。",
+    "vi": "Hôm nay cô ấy mua hai quả táo.",
+    "word": "苹果"
+   },
+   {
+    "zh": "她今天买了两个杯子。",
+    "vi": "Hôm nay cô ấy mua hai chiếc cốc.",
+    "word": "杯子"
+   }
+  ],
+  [
+   {
+    "zh": "弟弟上午在家看电视。",
+    "vi": "Em trai xem ti vi ở nhà vào buổi sáng.",
+    "word": "上午"
+   },
+   {
+    "zh": "弟弟下午在家看电视。",
+    "vi": "Em trai xem ti vi ở nhà vào buổi chiều.",
+    "word": "下午"
+   }
+  ],
+  [
+   {
+    "zh": "请在这儿写你的名字。",
+    "vi": "Hãy viết tên của bạn ở đây.",
+    "word": "名字"
+   },
+   {
+    "zh": "请在这儿写你的电话号码。",
+    "vi": "Hãy viết số điện thoại của bạn ở đây.",
+    "word": "电话号码"
+   }
+  ],
+  [
+   {
+    "zh": "我们明天几点去商店？",
+    "vi": "Ngày mai mấy giờ chúng ta đi cửa hàng?",
+    "word": "明天"
+   },
+   {
+    "zh": "我们今天几点去商店？",
+    "vi": "Hôm nay mấy giờ chúng ta đi cửa hàng?",
+    "word": "今天"
+   }
+  ],
+  [
+   {
+    "zh": "他想买那件大衣服。",
+    "vi": "Anh ấy muốn mua bộ quần áo lớn kia.",
+    "word": "大"
+   },
+   {
+    "zh": "他想买那件小衣服。",
+    "vi": "Anh ấy muốn mua bộ quần áo nhỏ kia.",
+    "word": "小"
+   }
+  ],
+  [
+   {
+    "zh": "今天很冷，你想出去吗？",
+    "vi": "Hôm nay rất lạnh, bạn muốn ra ngoài không?",
+    "word": "冷"
+   },
+   {
+    "zh": "今天很热，你想出去吗？",
+    "vi": "Hôm nay rất nóng, bạn muốn ra ngoài không?",
+    "word": "热"
+   }
+  ],
+  [
+   {
+    "zh": "我女儿今年六岁了。",
+    "vi": "Năm nay con gái tôi đã sáu tuổi.",
+    "word": "六"
+   },
+   {
+    "zh": "我女儿今年九岁了。",
+    "vi": "Năm nay con gái tôi đã chín tuổi.",
+    "word": "九"
+   }
+  ],
+  [
+   {
+    "zh": "小李在医院工作。",
+    "vi": "Tiểu Lý làm việc ở bệnh viện.",
+    "word": "工作"
+   },
+   {
+    "zh": "小李在医院学习。",
+    "vi": "Tiểu Lý học tập ở bệnh viện.",
+    "word": "学习"
+   }
+  ],
+  [
+   {
+    "zh": "这本书是八块钱吗？",
+    "vi": "Quyển sách này giá tám tệ phải không?",
+    "word": "八"
+   },
+   {
+    "zh": "这本书是十块钱吗？",
+    "vi": "Quyển sách này giá mười tệ phải không?",
+    "word": "十"
+   }
+  ],
+  [
+   {
+    "zh": "他会说中文，也会写汉字。",
+    "vi": "Anh ấy biết nói tiếng Trung, cũng biết viết chữ Hán.",
+    "word": "汉字"
+   },
+   {
+    "zh": "他会说中文，也会写名字。",
+    "vi": "Anh ấy biết nói tiếng Trung, cũng biết viết tên.",
+    "word": "名字"
+   }
+  ],
+  [
+   {
+    "zh": "中午我们在学校吃米饭。",
+    "vi": "Buổi trưa chúng tôi ăn cơm ở trường.",
+    "word": "米饭"
+   },
+   {
+    "zh": "中午我们在学校吃面条。",
+    "vi": "Buổi trưa chúng tôi ăn mì ở trường.",
+    "word": "面条"
+   }
+  ],
+  [
+   {
+    "zh": "你昨天看见我的小狗了吗？",
+    "vi": "Hôm qua bạn có nhìn thấy chú chó nhỏ của tôi không?",
+    "word": "昨天"
+   },
+   {
+    "zh": "你今天看见我的小狗了吗？",
+    "vi": "Hôm nay bạn có nhìn thấy chú chó nhỏ của tôi không?",
+    "word": "今天"
+   }
+  ]
+ ],
+ "HSK2": [
+  [
+   {
+    "zh": "我把牛奶放在门口了。",
+    "vi": "Tôi đã để sữa ở cửa.",
+    "word": "牛奶"
+   },
+   {
+    "zh": "我把咖啡放在门口了。",
+    "vi": "Tôi đã để cà phê ở cửa.",
+    "word": "咖啡"
+   }
+  ],
+  [
+   {
+    "zh": "从这儿走到车站要十分钟。",
+    "vi": "Từ đây đi bộ đến bến xe mất mười phút.",
+    "word": "十"
+   },
+   {
+    "zh": "从这儿走到车站要十五分钟。",
+    "vi": "Từ đây đi bộ đến bến xe mất mười lăm phút.",
+    "word": "十五"
+   }
+  ],
+  [
+   {
+    "zh": "这双鞋比那双便宜二十块。",
+    "vi": "Đôi giày này rẻ hơn đôi kia hai mươi tệ.",
+    "word": "便宜"
+   },
+   {
+    "zh": "这双鞋比那双贵二十块。",
+    "vi": "Đôi giày này đắt hơn đôi kia hai mươi tệ.",
+    "word": "贵"
+   }
+  ],
+  [
+   {
+    "zh": "妹妹每天早上都去跑步。",
+    "vi": "Sáng nào em gái cũng đi chạy bộ.",
+    "word": "跑步"
+   },
+   {
+    "zh": "妹妹每天早上都去游泳。",
+    "vi": "Sáng nào em gái cũng đi bơi.",
+    "word": "游泳"
+   }
+  ],
+  [
+   {
+    "zh": "他还没找到自己的手表。",
+    "vi": "Anh ấy vẫn chưa tìm thấy đồng hồ đeo tay của mình.",
+    "word": "手表"
+   },
+   {
+    "zh": "他还没找到自己的手机。",
+    "vi": "Anh ấy vẫn chưa tìm thấy điện thoại của mình.",
+    "word": "手机"
+   }
+  ],
+  [
+   {
+    "zh": "你为什么不坐船回去？",
+    "vi": "Sao bạn không đi thuyền về?",
+    "word": "船"
+   },
+   {
+    "zh": "你为什么不坐飞机回去？",
+    "vi": "Sao bạn không đi máy bay về?",
+    "word": "飞机"
+   }
+  ],
+  [
+   {
+    "zh": "我们在饭店等了他半个小时。",
+    "vi": "Chúng tôi đợi anh ấy ở nhà hàng nửa tiếng.",
+    "word": "半"
+   },
+   {
+    "zh": "我们在饭店等了他两个小时。",
+    "vi": "Chúng tôi đợi anh ấy ở nhà hàng hai tiếng.",
+    "word": "两"
+   }
+  ],
+  [
+   {
+    "zh": "外面正在下雪，别开窗。",
+    "vi": "Bên ngoài đang có tuyết rơi, đừng mở cửa sổ.",
+    "word": "下雪"
+   },
+   {
+    "zh": "外面正在下雨，别开窗。",
+    "vi": "Bên ngoài đang mưa, đừng mở cửa sổ.",
+    "word": "下雨"
+   }
+  ],
+  [
+   {
+    "zh": "我觉得这道题有点儿难。",
+    "vi": "Tôi thấy câu này hơi khó.",
+    "word": "难"
+   },
+   {
+    "zh": "我觉得这道题有点儿长。",
+    "vi": "Tôi thấy câu này hơi dài.",
+    "word": "长"
+   }
+  ],
+  [
+   {
+    "zh": "请再给客人拿一杯果汁。",
+    "vi": "Hãy lấy thêm cho khách một cốc nước ép.",
+    "word": "果汁"
+   },
+   {
+    "zh": "请再给客人拿一杯热水。",
+    "vi": "Hãy lấy thêm cho khách một cốc nước nóng.",
+    "word": "热水"
+   }
+  ],
+  [
+   {
+    "zh": "上个星期他去过两次机场。",
+    "vi": "Tuần trước anh ấy đã đến sân bay hai lần.",
+    "word": "机场"
+   },
+   {
+    "zh": "上个星期他去过两次医院。",
+    "vi": "Tuần trước anh ấy đã đến bệnh viện hai lần.",
+    "word": "医院"
+   }
+  ],
+  [
+   {
+    "zh": "你穿红衣服很好看。",
+    "vi": "Bạn mặc đồ đỏ rất đẹp.",
+    "word": "红"
+   },
+   {
+    "zh": "你穿白衣服很好看。",
+    "vi": "Bạn mặc đồ trắng rất đẹp.",
+    "word": "白"
+   }
+  ],
+  [
+   {
+    "zh": "今天的课从八点半开始。",
+    "vi": "Tiết học hôm nay bắt đầu lúc tám giờ rưỡi.",
+    "word": "八"
+   },
+   {
+    "zh": "今天的课从九点半开始。",
+    "vi": "Tiết học hôm nay bắt đầu lúc chín giờ rưỡi.",
+    "word": "九"
+   }
+  ],
+  [
+   {
+    "zh": "他一边走路一边唱歌。",
+    "vi": "Anh ấy vừa đi bộ vừa hát.",
+    "word": "唱歌"
+   },
+   {
+    "zh": "他一边走路一边打电话。",
+    "vi": "Anh ấy vừa đi bộ vừa gọi điện.",
+    "word": "打电话"
+   }
+  ],
+  [
+   {
+    "zh": "他已经吃了药，现在想睡觉。",
+    "vi": "Anh ấy uống thuốc rồi, giờ muốn ngủ.",
+    "word": "睡觉"
+   },
+   {
+    "zh": "他已经吃了药，现在想休息。",
+    "vi": "Anh ấy uống thuốc rồi, giờ muốn nghỉ ngơi.",
+    "word": "休息"
+   }
+  ],
+  [
+   {
+    "zh": "你能帮我找一张地图吗？",
+    "vi": "Bạn có thể giúp tôi tìm một tấm bản đồ không?",
+    "word": "找"
+   },
+   {
+    "zh": "你能帮我买一张地图吗？",
+    "vi": "Bạn có thể giúp tôi mua một tấm bản đồ không?",
+    "word": "买"
+   }
+  ],
+  [
+   {
+    "zh": "哥哥是第一次来这儿旅游。",
+    "vi": "Đây là lần đầu anh trai đến đây du lịch.",
+    "word": "旅游"
+   },
+   {
+    "zh": "哥哥是第一次来这儿工作。",
+    "vi": "Đây là lần đầu anh trai đến đây làm việc.",
+    "word": "工作"
+   }
+  ],
+  [
+   {
+    "zh": "我住的地方离公司很近。",
+    "vi": "Chỗ tôi ở rất gần công ty.",
+    "word": "近"
+   },
+   {
+    "zh": "我住的地方离公司很远。",
+    "vi": "Chỗ tôi ở rất xa công ty.",
+    "word": "远"
+   }
+  ],
+  [
+   {
+    "zh": "她让我晚上给丈夫打电话。",
+    "vi": "Cô ấy bảo tôi buổi tối gọi điện cho chồng.",
+    "word": "丈夫"
+   },
+   {
+    "zh": "她让我晚上给儿子打电话。",
+    "vi": "Cô ấy bảo tôi buổi tối gọi điện cho con trai.",
+    "word": "儿子"
+   }
+  ],
+  [
+   {
+    "zh": "孩子们都在教室里写字。",
+    "vi": "Bọn trẻ đều đang viết chữ trong lớp.",
+    "word": "写字"
+   },
+   {
+    "zh": "孩子们都在教室里画画。",
+    "vi": "Bọn trẻ đều đang vẽ tranh trong lớp.",
+    "word": "画画"
+   }
+  ]
+ ],
+ "HSK3": [
+  [
+   {
+    "zh": "出门前记得把空调关掉。",
+    "vi": "Trước khi ra ngoài nhớ tắt điều hòa.",
+    "word": "空调"
+   },
+   {
+    "zh": "出门前记得把电视关掉。",
+    "vi": "Trước khi ra ngoài nhớ tắt ti vi.",
+    "word": "电视"
+   }
+  ],
+  [
+   {
+    "zh": "我们换个时间见面吧。",
+    "vi": "Chúng ta đổi thời gian gặp nhau nhé.",
+    "word": "时间"
+   },
+   {
+    "zh": "我们换个地方见面吧。",
+    "vi": "Chúng ta đổi địa điểm gặp nhau nhé.",
+    "word": "地方"
+   }
+  ],
+  [
+   {
+    "zh": "他对中国的历史特别感兴趣。",
+    "vi": "Anh ấy đặc biệt hứng thú với lịch sử Trung Quốc.",
+    "word": "历史"
+   },
+   {
+    "zh": "他对中国的文化特别感兴趣。",
+    "vi": "Anh ấy đặc biệt hứng thú với văn hóa Trung Quốc.",
+    "word": "文化"
+   }
+  ],
+  [
+   {
+    "zh": "这条路比以前安静多了。",
+    "vi": "Con đường này yên tĩnh hơn trước nhiều.",
+    "word": "安静"
+   },
+   {
+    "zh": "这条路比以前干净多了。",
+    "vi": "Con đường này sạch sẽ hơn trước nhiều.",
+    "word": "干净"
+   }
+  ],
+  [
+   {
+    "zh": "我刚走进厨房就听见了笑声。",
+    "vi": "Tôi vừa bước vào bếp đã nghe thấy tiếng cười.",
+    "word": "厨房"
+   },
+   {
+    "zh": "我刚走进客厅就听见了笑声。",
+    "vi": "Tôi vừa bước vào phòng khách đã nghe thấy tiếng cười.",
+    "word": "客厅"
+   }
+  ],
+  [
+   {
+    "zh": "除了周一，他每天都去图书馆。",
+    "vi": "Trừ thứ hai, ngày nào anh ấy cũng đến thư viện.",
+    "word": "图书馆"
+   },
+   {
+    "zh": "除了周一，他每天都去公园。",
+    "vi": "Trừ thứ hai, ngày nào anh ấy cũng đến công viên.",
+    "word": "公园"
+   }
+  ],
+  [
+   {
+    "zh": "这次考试我最担心的是听力。",
+    "vi": "Điều tôi lo nhất trong kỳ thi này là nghe hiểu.",
+    "word": "听力"
+   },
+   {
+    "zh": "这次考试我最担心的是阅读。",
+    "vi": "Điều tôi lo nhất trong kỳ thi này là đọc hiểu.",
+    "word": "阅读"
+   }
+  ],
+  [
+   {
+    "zh": "她终于把护照找回来了。",
+    "vi": "Cuối cùng cô ấy đã tìm lại được hộ chiếu.",
+    "word": "护照"
+   },
+   {
+    "zh": "她终于把钱包找回来了。",
+    "vi": "Cuối cùng cô ấy đã tìm lại được ví tiền.",
+    "word": "钱包"
+   }
+  ],
+  [
+   {
+    "zh": "雨越下越大，我们只好回家。",
+    "vi": "Mưa mỗi lúc một to, chúng tôi đành về nhà.",
+    "word": "回家"
+   },
+   {
+    "zh": "雨越下越大，我们只好停车。",
+    "vi": "Mưa mỗi lúc một to, chúng tôi đành dừng xe.",
+    "word": "停车"
+   }
+  ],
+  [
+   {
+    "zh": "请把这两张照片放在一起。",
+    "vi": "Hãy đặt hai tấm ảnh này cạnh nhau.",
+    "word": "放"
+   },
+   {
+    "zh": "请把这两张照片贴在一起。",
+    "vi": "Hãy dán hai tấm ảnh này cạnh nhau.",
+    "word": "贴"
+   }
+  ],
+  [
+   {
+    "zh": "我还没习惯这里的天气。",
+    "vi": "Tôi vẫn chưa quen với thời tiết ở đây.",
+    "word": "天气"
+   },
+   {
+    "zh": "我还没习惯这里的生活。",
+    "vi": "Tôi vẫn chưa quen với cuộc sống ở đây.",
+    "word": "生活"
+   }
+  ],
+  [
+   {
+    "zh": "这件事让我想起了以前的同事。",
+    "vi": "Việc này khiến tôi nhớ đến đồng nghiệp cũ.",
+    "word": "同事"
+   },
+   {
+    "zh": "这件事让我想起了以前的邻居。",
+    "vi": "Việc này khiến tôi nhớ đến hàng xóm cũ.",
+    "word": "邻居"
+   }
+  ],
+  [
+   {
+    "zh": "他花了一个晚上准备比赛。",
+    "vi": "Anh ấy dành một buổi tối để chuẩn bị cho cuộc thi.",
+    "word": "比赛"
+   },
+   {
+    "zh": "他花了一个晚上准备面试。",
+    "vi": "Anh ấy dành một buổi tối để chuẩn bị cho buổi phỏng vấn.",
+    "word": "面试"
+   }
+  ],
+  [
+   {
+    "zh": "要是明天有空，我就陪你去爬山。",
+    "vi": "Nếu mai rảnh, tôi sẽ đi leo núi cùng bạn.",
+    "word": "爬山"
+   },
+   {
+    "zh": "要是明天有空，我就陪你去购物。",
+    "vi": "Nếu mai rảnh, tôi sẽ đi mua sắm cùng bạn.",
+    "word": "购物"
+   }
+  ],
+  [
+   {
+    "zh": "这家店的面包每天都卖得很快。",
+    "vi": "Bánh mì của tiệm này ngày nào cũng bán rất nhanh.",
+    "word": "面包"
+   },
+   {
+    "zh": "这家店的蛋糕每天都卖得很快。",
+    "vi": "Bánh ngọt của tiệm này ngày nào cũng bán rất nhanh.",
+    "word": "蛋糕"
+   }
+  ],
+  [
+   {
+    "zh": "请你把刚才的问题再说一遍。",
+    "vi": "Bạn hãy nói lại câu hỏi vừa rồi một lần nữa.",
+    "word": "问题"
+   },
+   {
+    "zh": "请你把刚才的故事再说一遍。",
+    "vi": "Bạn hãy nói lại câu chuyện vừa rồi một lần nữa.",
+    "word": "故事"
+   }
+  ],
+  [
+   {
+    "zh": "我差点儿忘了今天是星期五。",
+    "vi": "Tôi suýt quên hôm nay là thứ sáu.",
+    "word": "星期五"
+   },
+   {
+    "zh": "我差点儿忘了今天是星期六。",
+    "vi": "Tôi suýt quên hôm nay là thứ bảy.",
+    "word": "星期六"
+   }
+  ],
+  [
+   {
+    "zh": "他正在教奶奶怎么用手机拍照。",
+    "vi": "Anh ấy đang dạy bà nội dùng điện thoại để chụp ảnh.",
+    "word": "拍照"
+   },
+   {
+    "zh": "他正在教奶奶怎么用手机上网。",
+    "vi": "Anh ấy đang dạy bà nội dùng điện thoại để lên mạng.",
+    "word": "上网"
+   }
+  ],
+  [
+   {
+    "zh": "我在地铁站附近租了一间房子。",
+    "vi": "Tôi thuê một căn nhà gần ga tàu điện ngầm.",
+    "word": "房子"
+   },
+   {
+    "zh": "我在地铁站附近租了一间办公室。",
+    "vi": "Tôi thuê một văn phòng gần ga tàu điện ngầm.",
+    "word": "办公室"
+   }
+  ],
+  [
+   {
+    "zh": "这个孩子已经能自己穿衣服了。",
+    "vi": "Đứa trẻ này đã có thể tự mặc quần áo rồi.",
+    "word": "穿衣服"
+   },
+   {
+    "zh": "这个孩子已经能自己洗澡了。",
+    "vi": "Đứa trẻ này đã có thể tự tắm rồi.",
+    "word": "洗澡"
+   }
+  ]
+ ],
+ "HSK4": [
+  [
+   {
+    "zh": "由于大雾，航班被迫推迟了。",
+    "vi": "Vì sương mù dày, chuyến bay buộc phải hoãn.",
+    "word": "推迟"
+   },
+   {
+    "zh": "由于大雾，航班被迫取消了。",
+    "vi": "Vì sương mù dày, chuyến bay buộc phải hủy.",
+    "word": "取消"
+   }
+  ],
+  [
+   {
+    "zh": "他不仅会修电脑，还会设计网站。",
+    "vi": "Anh ấy không chỉ biết sửa máy tính mà còn biết thiết kế trang web.",
+    "word": "设计"
+   },
+   {
+    "zh": "他不仅会修电脑，还会管理网站。",
+    "vi": "Anh ấy không chỉ biết sửa máy tính mà còn biết quản lý trang web.",
+    "word": "管理"
+   }
+  ],
+  [
+   {
+    "zh": "我打算把这笔钱用来旅行。",
+    "vi": "Tôi định dùng khoản tiền này để du lịch.",
+    "word": "旅行"
+   },
+   {
+    "zh": "我打算把这笔钱用来学习。",
+    "vi": "Tôi định dùng khoản tiền này để học tập.",
+    "word": "学习"
+   }
+  ],
+  [
+   {
+    "zh": "请在表格上填写您的地址。",
+    "vi": "Vui lòng điền địa chỉ của bạn vào biểu mẫu.",
+    "word": "地址"
+   },
+   {
+    "zh": "请在表格上填写您的职业。",
+    "vi": "Vui lòng điền nghề nghiệp của bạn vào biểu mẫu.",
+    "word": "职业"
+   }
+  ],
+  [
+   {
+    "zh": "经理让我负责这次活动的安排。",
+    "vi": "Giám đốc giao tôi phụ trách sắp xếp sự kiện lần này.",
+    "word": "安排"
+   },
+   {
+    "zh": "经理让我负责这次活动的宣传。",
+    "vi": "Giám đốc giao tôi phụ trách quảng bá sự kiện lần này.",
+    "word": "宣传"
+   }
+  ],
+  [
+   {
+    "zh": "即使工作再忙，也要坚持锻炼。",
+    "vi": "Dù công việc bận đến đâu cũng phải kiên trì tập thể dục.",
+    "word": "锻炼"
+   },
+   {
+    "zh": "即使工作再忙，也要坚持阅读。",
+    "vi": "Dù công việc bận đến đâu cũng phải kiên trì đọc sách.",
+    "word": "阅读"
+   }
+  ],
+  [
+   {
+    "zh": "他通过这次比赛积累了不少经验。",
+    "vi": "Qua cuộc thi này, anh ấy đã tích lũy được khá nhiều kinh nghiệm.",
+    "word": "经验"
+   },
+   {
+    "zh": "他通过这次比赛积累了不少信心。",
+    "vi": "Qua cuộc thi này, anh ấy đã tích lũy được khá nhiều sự tự tin.",
+    "word": "信心"
+   }
+  ],
+  [
+   {
+    "zh": "这种材料的主要优点是轻。",
+    "vi": "Ưu điểm chính của vật liệu này là nhẹ.",
+    "word": "轻"
+   },
+   {
+    "zh": "这种材料的主要优点是便宜。",
+    "vi": "Ưu điểm chính của vật liệu này là rẻ.",
+    "word": "便宜"
+   }
+  ],
+  [
+   {
+    "zh": "只要大家互相理解，问题就不难解决。",
+    "vi": "Chỉ cần mọi người thấu hiểu nhau thì vấn đề không khó giải quyết.",
+    "word": "理解"
+   },
+   {
+    "zh": "只要大家互相帮助，问题就不难解决。",
+    "vi": "Chỉ cần mọi người giúp đỡ nhau thì vấn đề không khó giải quyết.",
+    "word": "帮助"
+   }
+  ],
+  [
+   {
+    "zh": "她把会议内容翻译成了中文。",
+    "vi": "Cô ấy dịch nội dung cuộc họp sang tiếng Trung.",
+    "word": "中文"
+   },
+   {
+    "zh": "她把会议内容翻译成了越南语。",
+    "vi": "Cô ấy dịch nội dung cuộc họp sang tiếng Việt.",
+    "word": "越南语"
+   }
+  ],
+  [
+   {
+    "zh": "与去年相比，今年的收入增加了两成。",
+    "vi": "So với năm ngoái, thu nhập năm nay tăng hai mươi phần trăm.",
+    "word": "增加"
+   },
+   {
+    "zh": "与去年相比，今年的收入减少了两成。",
+    "vi": "So với năm ngoái, thu nhập năm nay giảm hai mươi phần trăm.",
+    "word": "减少"
+   }
+  ],
+  [
+   {
+    "zh": "他决定提前一天出发，以免耽误工作。",
+    "vi": "Anh ấy quyết định khởi hành sớm một ngày để tránh ảnh hưởng công việc.",
+    "word": "出发"
+   },
+   {
+    "zh": "他决定提前一天回来，以免耽误工作。",
+    "vi": "Anh ấy quyết định trở về sớm một ngày để tránh ảnh hưởng công việc.",
+    "word": "回来"
+   }
+  ],
+  [
+   {
+    "zh": "我对这家公司的服务很满意。",
+    "vi": "Tôi rất hài lòng về dịch vụ của công ty này.",
+    "word": "服务"
+   },
+   {
+    "zh": "我对这家公司的产品很满意。",
+    "vi": "Tôi rất hài lòng về sản phẩm của công ty này.",
+    "word": "产品"
+   }
+  ],
+  [
+   {
+    "zh": "你最好先跟客户确认一下数量。",
+    "vi": "Tốt nhất bạn nên xác nhận lại số lượng với khách hàng trước.",
+    "word": "数量"
+   },
+   {
+    "zh": "你最好先跟客户确认一下价格。",
+    "vi": "Tốt nhất bạn nên xác nhận lại giá cả với khách hàng trước.",
+    "word": "价格"
+   }
+  ],
+  [
+   {
+    "zh": "经过讨论，我们决定保留原来的计划。",
+    "vi": "Sau khi thảo luận, chúng tôi quyết định giữ nguyên kế hoạch ban đầu.",
+    "word": "保留"
+   },
+   {
+    "zh": "经过讨论，我们决定改变原来的计划。",
+    "vi": "Sau khi thảo luận, chúng tôi quyết định thay đổi kế hoạch ban đầu.",
+    "word": "改变"
+   }
+  ],
+  [
+   {
+    "zh": "他总能用简单的语言解释复杂的问题。",
+    "vi": "Anh ấy luôn có thể dùng ngôn ngữ đơn giản để giải thích vấn đề phức tạp.",
+    "word": "问题"
+   },
+   {
+    "zh": "他总能用简单的语言解释复杂的规则。",
+    "vi": "Anh ấy luôn có thể dùng ngôn ngữ đơn giản để giải thích quy tắc phức tạp.",
+    "word": "规则"
+   }
+  ],
+  [
+   {
+    "zh": "这份工作要求申请人有两年的教学经验。",
+    "vi": "Công việc này yêu cầu ứng viên có hai năm kinh nghiệm giảng dạy.",
+    "word": "教学"
+   },
+   {
+    "zh": "这份工作要求申请人有两年的管理经验。",
+    "vi": "Công việc này yêu cầu ứng viên có hai năm kinh nghiệm quản lý.",
+    "word": "管理"
+   }
+  ],
+  [
+   {
+    "zh": "她一收到通知就给我发了消息。",
+    "vi": "Vừa nhận được thông báo, cô ấy đã nhắn cho tôi.",
+    "word": "通知"
+   },
+   {
+    "zh": "她一收到邀请就给我发了消息。",
+    "vi": "Vừa nhận được lời mời, cô ấy đã nhắn cho tôi.",
+    "word": "邀请"
+   }
+  ],
+  [
+   {
+    "zh": "如果你不同意，请直接说明原因。",
+    "vi": "Nếu không đồng ý, bạn hãy trực tiếp nêu nguyên nhân.",
+    "word": "原因"
+   },
+   {
+    "zh": "如果你不同意，请直接说明理由。",
+    "vi": "Nếu không đồng ý, bạn hãy trực tiếp nêu lý do.",
+    "word": "理由"
+   }
+  ],
+  [
+   {
+    "zh": "我原来以为这次出差只需要三天。",
+    "vi": "Ban đầu tôi tưởng chuyến công tác này chỉ cần ba ngày.",
+    "word": "三"
+   },
+   {
+    "zh": "我原来以为这次出差只需要四天。",
+    "vi": "Ban đầu tôi tưởng chuyến công tác này chỉ cần bốn ngày.",
+    "word": "四"
+   }
+  ]
+ ],
+ "HSK5": [
+  [
+   {
+    "zh": "为了降低成本，工厂决定重新选择供应商。",
+    "vi": "Để giảm chi phí, nhà máy quyết định chọn lại nhà cung cấp.",
+    "word": "供应商"
+   },
+   {
+    "zh": "为了降低成本，工厂决定重新选择运输方式。",
+    "vi": "Để giảm chi phí, nhà máy quyết định chọn lại phương thức vận chuyển.",
+    "word": "运输方式"
+   }
+  ],
+  [
+   {
+    "zh": "这次调查主要针对消费者的实际需求。",
+    "vi": "Cuộc khảo sát này chủ yếu nhắm đến nhu cầu thực tế của người tiêu dùng.",
+    "word": "消费者"
+   },
+   {
+    "zh": "这次调查主要针对毕业生的实际需求。",
+    "vi": "Cuộc khảo sát này chủ yếu nhắm đến nhu cầu thực tế của sinh viên mới tốt nghiệp.",
+    "word": "毕业生"
+   }
+  ],
+  [
+   {
+    "zh": "在签订合同之前，双方必须明确各自的责任。",
+    "vi": "Trước khi ký hợp đồng, hai bên phải làm rõ trách nhiệm của mỗi bên.",
+    "word": "责任"
+   },
+   {
+    "zh": "在签订合同之前，双方必须明确各自的权利。",
+    "vi": "Trước khi ký hợp đồng, hai bên phải làm rõ quyền lợi của mỗi bên.",
+    "word": "权利"
+   }
+  ],
+  [
+   {
+    "zh": "他提出的建议得到了大多数代表的支持。",
+    "vi": "Đề xuất của anh ấy nhận được sự ủng hộ của đa số đại diện.",
+    "word": "支持"
+   },
+   {
+    "zh": "他提出的建议得到了大多数代表的认可。",
+    "vi": "Đề xuất của anh ấy nhận được sự công nhận của đa số đại diện.",
+    "word": "认可"
+   }
+  ],
+  [
+   {
+    "zh": "这场暴雨给当地的农业带来了严重影响。",
+    "vi": "Trận mưa lớn này đã ảnh hưởng nghiêm trọng đến nông nghiệp địa phương.",
+    "word": "农业"
+   },
+   {
+    "zh": "这场暴雨给当地的交通带来了严重影响。",
+    "vi": "Trận mưa lớn này đã ảnh hưởng nghiêm trọng đến giao thông địa phương.",
+    "word": "交通"
+   }
+  ],
+  [
+   {
+    "zh": "随着人口增加，城市对住房的需求不断增长。",
+    "vi": "Dân số tăng khiến nhu cầu nhà ở của thành phố không ngừng tăng lên.",
+    "word": "住房"
+   },
+   {
+    "zh": "随着人口增加，城市对能源的需求不断增长。",
+    "vi": "Dân số tăng khiến nhu cầu năng lượng của thành phố không ngừng tăng lên.",
+    "word": "能源"
+   }
+  ],
+  [
+   {
+    "zh": "她坚持每天记录实验中的数据。",
+    "vi": "Cô ấy kiên trì ghi lại số liệu trong thí nghiệm mỗi ngày.",
+    "word": "数据"
+   },
+   {
+    "zh": "她坚持每天记录实验中的变化。",
+    "vi": "Cô ấy kiên trì ghi lại những thay đổi trong thí nghiệm mỗi ngày.",
+    "word": "变化"
+   }
+  ],
+  [
+   {
+    "zh": "我们需要从不同角度分析这次失败的原因。",
+    "vi": "Chúng ta cần phân tích nguyên nhân thất bại lần này từ nhiều góc độ.",
+    "word": "失败"
+   },
+   {
+    "zh": "我们需要从不同角度分析这次成功的原因。",
+    "vi": "Chúng ta cần phân tích nguyên nhân thành công lần này từ nhiều góc độ.",
+    "word": "成功"
+   }
+  ],
+  [
+   {
+    "zh": "这部纪录片真实地反映了当地居民的生活。",
+    "vi": "Bộ phim tài liệu này phản ánh chân thực cuộc sống của cư dân địa phương.",
+    "word": "生活"
+   },
+   {
+    "zh": "这部纪录片真实地反映了当地居民的习惯。",
+    "vi": "Bộ phim tài liệu này phản ánh chân thực thói quen của cư dân địa phương.",
+    "word": "习惯"
+   }
+  ],
+  [
+   {
+    "zh": "除非得到书面许可，否则不得复制这些资料。",
+    "vi": "Nếu chưa có sự cho phép bằng văn bản thì không được sao chép những tài liệu này.",
+    "word": "复制"
+   },
+   {
+    "zh": "除非得到书面许可，否则不得公开这些资料。",
+    "vi": "Nếu chưa có sự cho phép bằng văn bản thì không được công khai những tài liệu này.",
+    "word": "公开"
+   }
+  ],
+  [
+   {
+    "zh": "这家企业十分重视员工的培训。",
+    "vi": "Doanh nghiệp này rất coi trọng việc đào tạo nhân viên.",
+    "word": "培训"
+   },
+   {
+    "zh": "这家企业十分重视员工的安全。",
+    "vi": "Doanh nghiệp này rất coi trọng an toàn của nhân viên.",
+    "word": "安全"
+   }
+  ],
+  [
+   {
+    "zh": "他在发言中强调了保护环境的重要性。",
+    "vi": "Trong bài phát biểu, anh ấy nhấn mạnh tầm quan trọng của việc bảo vệ môi trường.",
+    "word": "环境"
+   },
+   {
+    "zh": "他在发言中强调了保护隐私的重要性。",
+    "vi": "Trong bài phát biểu, anh ấy nhấn mạnh tầm quan trọng của việc bảo vệ quyền riêng tư.",
+    "word": "隐私"
+   }
+  ],
+  [
+   {
+    "zh": "由于预算有限，我们暂时无法扩大生产规模。",
+    "vi": "Do ngân sách có hạn, tạm thời chúng tôi chưa thể mở rộng quy mô sản xuất.",
+    "word": "扩大"
+   },
+   {
+    "zh": "由于预算有限，我们暂时无法缩小生产规模。",
+    "vi": "Do ngân sách có hạn, tạm thời chúng tôi chưa thể thu hẹp quy mô sản xuất.",
+    "word": "缩小"
+   }
+  ],
+  [
+   {
+    "zh": "他努力在工作和家庭之间保持平衡。",
+    "vi": "Anh ấy cố gắng cân bằng giữa công việc và gia đình.",
+    "word": "家庭"
+   },
+   {
+    "zh": "他努力在工作和学习之间保持平衡。",
+    "vi": "Anh ấy cố gắng cân bằng giữa công việc và học tập.",
+    "word": "学习"
+   }
+  ],
+  [
+   {
+    "zh": "公司计划下个月正式推出新的产品。",
+    "vi": "Công ty dự định chính thức ra mắt sản phẩm mới vào tháng tới.",
+    "word": "产品"
+   },
+   {
+    "zh": "公司计划下个月正式推出新的服务。",
+    "vi": "Công ty dự định chính thức ra mắt dịch vụ mới vào tháng tới.",
+    "word": "服务"
+   }
+  ],
+  [
+   {
+    "zh": "经过反复比较，她最终选择了质量更有优势的方案。",
+    "vi": "Sau nhiều lần so sánh, cuối cùng cô ấy chọn phương án có lợi thế hơn về chất lượng.",
+    "word": "质量"
+   },
+   {
+    "zh": "经过反复比较，她最终选择了价格更有优势的方案。",
+    "vi": "Sau nhiều lần so sánh, cuối cùng cô ấy chọn phương án có lợi thế hơn về giá cả.",
+    "word": "价格"
+   }
+  ],
+  [
+   {
+    "zh": "学生可以根据自己的兴趣自由选择课程。",
+    "vi": "Sinh viên có thể tự do lựa chọn môn học theo sở thích.",
+    "word": "课程"
+   },
+   {
+    "zh": "学生可以根据自己的兴趣自由选择研究方向。",
+    "vi": "Sinh viên có thể tự do lựa chọn hướng nghiên cứu theo sở thích.",
+    "word": "研究方向"
+   }
+  ],
+  [
+   {
+    "zh": "这次培训的目的在于提高团队的效率。",
+    "vi": "Mục đích của khóa đào tạo này là nâng cao hiệu suất của nhóm.",
+    "word": "效率"
+   },
+   {
+    "zh": "这次培训的目的在于提高团队的沟通能力。",
+    "vi": "Mục đích của khóa đào tạo này là nâng cao khả năng giao tiếp của nhóm.",
+    "word": "沟通能力"
+   }
+  ],
+  [
+   {
+    "zh": "他没有直接回答，而是举了一个简单的例子。",
+    "vi": "Anh ấy không trả lời trực tiếp mà đưa ra một ví dụ đơn giản.",
+    "word": "简单"
+   },
+   {
+    "zh": "他没有直接回答，而是举了一个具体的例子。",
+    "vi": "Anh ấy không trả lời trực tiếp mà đưa ra một ví dụ cụ thể.",
+    "word": "具体"
+   }
+  ],
+  [
+   {
+    "zh": "经过半年努力，这项技术终于获得了专利。",
+    "vi": "Sau nửa năm nỗ lực, công nghệ này cuối cùng đã nhận được bằng sáng chế.",
+    "word": "专利"
+   },
+   {
+    "zh": "经过半年努力，这项技术终于获得了投资。",
+    "vi": "Sau nửa năm nỗ lực, công nghệ này cuối cùng đã nhận được vốn đầu tư.",
+    "word": "投资"
+   }
+  ]
+ ],
+ "HSK6": [
+  [
+   {
+    "zh": "面对市场波动，企业应当适时调整经营策略。",
+    "vi": "Trước biến động thị trường, doanh nghiệp nên điều chỉnh chiến lược kinh doanh đúng lúc.",
+    "word": "经营策略"
+   },
+   {
+    "zh": "面对市场波动，企业应当适时调整投资方向。",
+    "vi": "Trước biến động thị trường, doanh nghiệp nên điều chỉnh hướng đầu tư đúng lúc.",
+    "word": "投资方向"
+   }
+  ],
+  [
+   {
+    "zh": "这项改革能否顺利推进，关键在于各部门之间的协调。",
+    "vi": "Việc cải cách này có tiến triển thuận lợi hay không phụ thuộc chủ yếu vào sự điều phối giữa các bộ phận.",
+    "word": "协调"
+   },
+   {
+    "zh": "这项改革能否顺利推进，关键在于各部门之间的配合。",
+    "vi": "Việc cải cách này có tiến triển thuận lợi hay không phụ thuộc chủ yếu vào sự phối hợp giữa các bộ phận.",
+    "word": "配合"
+   }
+  ],
+  [
+   {
+    "zh": "研究人员尚未排除人为因素对结果的影响。",
+    "vi": "Các nhà nghiên cứu vẫn chưa loại trừ ảnh hưởng của yếu tố con người lên kết quả.",
+    "word": "人为因素"
+   },
+   {
+    "zh": "研究人员尚未排除设备故障对结果的影响。",
+    "vi": "Các nhà nghiên cứu vẫn chưa loại trừ ảnh hưởng của sự cố thiết bị lên kết quả.",
+    "word": "设备故障"
+   }
+  ],
+  [
+   {
+    "zh": "即便短期内难以见效，我们也不应轻易放弃尝试。",
+    "vi": "Dù khó thấy hiệu quả trong ngắn hạn, chúng ta cũng không nên dễ dàng từ bỏ việc thử nghiệm.",
+    "word": "尝试"
+   },
+   {
+    "zh": "即便短期内难以见效，我们也不应轻易放弃探索。",
+    "vi": "Dù khó thấy hiệu quả trong ngắn hạn, chúng ta cũng không nên dễ dàng từ bỏ việc tìm tòi.",
+    "word": "探索"
+   }
+  ],
+  [
+   {
+    "zh": "这份报告的结论缺乏充分的理论依据。",
+    "vi": "Kết luận của báo cáo này thiếu cơ sở lý luận đầy đủ.",
+    "word": "理论依据"
+   },
+   {
+    "zh": "这份报告的结论缺乏充分的数据支持。",
+    "vi": "Kết luận của báo cáo này thiếu dữ liệu hỗ trợ đầy đủ.",
+    "word": "数据支持"
+   }
+  ],
+  [
+   {
+    "zh": "他善于从看似矛盾的现象中找出内在的联系。",
+    "vi": "Anh ấy giỏi tìm ra mối liên hệ bên trong những hiện tượng tưởng chừng mâu thuẫn.",
+    "word": "联系"
+   },
+   {
+    "zh": "他善于从看似矛盾的现象中找出内在的规律。",
+    "vi": "Anh ấy giỏi tìm ra quy luật bên trong những hiện tượng tưởng chừng mâu thuẫn.",
+    "word": "规律"
+   }
+  ],
+  [
+   {
+    "zh": "在追求经济效益的同时，企业不能忽视社会责任。",
+    "vi": "Trong khi theo đuổi lợi ích kinh tế, doanh nghiệp không thể xem nhẹ trách nhiệm xã hội.",
+    "word": "社会责任"
+   },
+   {
+    "zh": "在追求经济效益的同时，企业不能忽视生态保护。",
+    "vi": "Trong khi theo đuổi lợi ích kinh tế, doanh nghiệp không thể xem nhẹ việc bảo vệ hệ sinh thái.",
+    "word": "生态保护"
+   }
+  ],
+  [
+   {
+    "zh": "项目延期并非资金不足所致，而是因为审批流程发生了变化。",
+    "vi": "Dự án chậm tiến độ không phải do thiếu vốn mà do thay đổi quy trình phê duyệt.",
+    "word": "审批流程"
+   },
+   {
+    "zh": "项目延期并非资金不足所致，而是因为设计方案发生了变化。",
+    "vi": "Dự án chậm tiến độ không phải do thiếu vốn mà do thay đổi phương án thiết kế.",
+    "word": "设计方案"
+   }
+  ],
+  [
+   {
+    "zh": "传统手艺的传承离不开年轻一代的参与。",
+    "vi": "Việc lưu truyền nghề thủ công truyền thống không thể thiếu sự tham gia của thế hệ trẻ.",
+    "word": "参与"
+   },
+   {
+    "zh": "传统手艺的传承离不开年轻一代的创新。",
+    "vi": "Việc lưu truyền nghề thủ công truyền thống không thể thiếu đổi mới của thế hệ trẻ.",
+    "word": "创新"
+   }
+  ],
+  [
+   {
+    "zh": "这次讨论促使我们重新审视原有的评价标准。",
+    "vi": "Cuộc thảo luận này khiến chúng tôi xem xét lại tiêu chí đánh giá ban đầu.",
+    "word": "评价标准"
+   },
+   {
+    "zh": "这次讨论促使我们重新审视原有的管理模式。",
+    "vi": "Cuộc thảo luận này khiến chúng tôi xem xét lại mô hình quản lý ban đầu.",
+    "word": "管理模式"
+   }
+  ],
+  [
+   {
+    "zh": "只有充分尊重个体差异，才能真正实现因材施教。",
+    "vi": "Chỉ khi tôn trọng đầy đủ sự khác biệt cá nhân mới thực sự đạt được việc dạy theo năng lực từng người.",
+    "word": "因材施教"
+   },
+   {
+    "zh": "只有充分尊重个体差异，才能真正实现教育公平。",
+    "vi": "Chỉ khi tôn trọng đầy đủ sự khác biệt cá nhân mới thực sự đạt được công bằng giáo dục.",
+    "word": "教育公平"
+   }
+  ],
+  [
+   {
+    "zh": "尽管各方意见不一，最终仍就核心条款达成了共识。",
+    "vi": "Dù có nhiều ý kiến khác nhau, cuối cùng các bên vẫn thống nhất về các điều khoản cốt lõi.",
+    "word": "核心条款"
+   },
+   {
+    "zh": "尽管各方意见不一，最终仍就实施细则达成了共识。",
+    "vi": "Dù có nhiều ý kiến khác nhau, cuối cùng các bên vẫn thống nhất về chi tiết thực hiện.",
+    "word": "实施细则"
+   }
+  ],
+  [
+   {
+    "zh": "知识的价值在于能否将其转化为解决实际问题的能力。",
+    "vi": "Giá trị của tri thức nằm ở việc có thể chuyển hóa nó thành năng lực giải quyết vấn đề thực tế hay không.",
+    "word": "能力"
+   },
+   {
+    "zh": "知识的价值在于能否将其转化为解决实际问题的方法。",
+    "vi": "Giá trị của tri thức nằm ở việc có thể chuyển hóa nó thành phương pháp giải quyết vấn đề thực tế hay không.",
+    "word": "方法"
+   }
+  ],
+  [
+   {
+    "zh": "城市规划既要兼顾眼前的需求，也要为未来的发展预留空间。",
+    "vi": "Quy hoạch đô thị vừa phải đáp ứng nhu cầu trước mắt vừa phải dành không gian cho sự phát triển sau này.",
+    "word": "发展"
+   },
+   {
+    "zh": "城市规划既要兼顾眼前的需求，也要为未来的扩建预留空间。",
+    "vi": "Quy hoạch đô thị vừa phải đáp ứng nhu cầu trước mắt vừa phải dành không gian cho việc mở rộng sau này.",
+    "word": "扩建"
+   }
+  ],
+  [
+   {
+    "zh": "这项发现为进一步研究疾病的成因提供了新线索。",
+    "vi": "Phát hiện này cung cấp manh mối mới để nghiên cứu sâu hơn về nguyên nhân của bệnh.",
+    "word": "成因"
+   },
+   {
+    "zh": "这项发现为进一步研究疾病的演变过程提供了新线索。",
+    "vi": "Phát hiện này cung cấp manh mối mới để nghiên cứu sâu hơn về quá trình diễn biến của bệnh.",
+    "word": "演变过程"
+   }
+  ],
+  [
+   {
+    "zh": "与其一味追求速度，不如先确保数据准确。",
+    "vi": "Thay vì chỉ chạy theo tốc độ, tốt hơn nên bảo đảm dữ liệu chính xác trước.",
+    "word": "数据准确"
+   },
+   {
+    "zh": "与其一味追求速度，不如先确保流程规范。",
+    "vi": "Thay vì chỉ chạy theo tốc độ, tốt hơn nên bảo đảm quy trình đúng chuẩn trước.",
+    "word": "流程规范"
+   }
+  ],
+  [
+   {
+    "zh": "候选人必须具备独立处理突发事件的能力。",
+    "vi": "Ứng viên phải có khả năng tự xử lý sự cố bất ngờ.",
+    "word": "突发事件"
+   },
+   {
+    "zh": "候选人必须具备独立处理复杂纠纷的能力。",
+    "vi": "Ứng viên phải có khả năng tự xử lý tranh chấp phức tạp.",
+    "word": "复杂纠纷"
+   }
+  ],
+  [
+   {
+    "zh": "政策的落实有赖于持续的监督。",
+    "vi": "Việc thực thi chính sách phụ thuộc vào sự giám sát liên tục.",
+    "word": "监督"
+   },
+   {
+    "zh": "政策的落实有赖于持续的资金投入。",
+    "vi": "Việc thực thi chính sách phụ thuộc vào nguồn vốn đầu tư liên tục.",
+    "word": "资金投入"
+   }
+  ],
+  [
+   {
+    "zh": "这项措施在提高效率的同时，也带来了新的风险。",
+    "vi": "Biện pháp này vừa nâng cao hiệu suất vừa mang lại rủi ro mới.",
+    "word": "风险"
+   },
+   {
+    "zh": "这项措施在提高效率的同时，也带来了新的挑战。",
+    "vi": "Biện pháp này vừa nâng cao hiệu suất vừa mang lại thách thức mới.",
+    "word": "挑战"
+   }
+  ],
+  [
+   {
+    "zh": "面对质疑，他没有回避，而是逐一澄清了有关事实。",
+    "vi": "Trước những nghi vấn, anh ấy không né tránh mà lần lượt làm rõ sự thật liên quan.",
+    "word": "事实"
+   },
+   {
+    "zh": "面对质疑，他没有回避，而是逐一澄清了有关细节。",
+    "vi": "Trước những nghi vấn, anh ấy không né tránh mà lần lượt làm rõ chi tiết liên quan.",
+    "word": "细节"
+   }
+  ]
+ ]
+}
